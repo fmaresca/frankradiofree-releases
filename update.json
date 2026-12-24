@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "versionName": "1.1.20",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/fmaresca/frankradiofree-releases/releases/download/v1.1.20-vc22/FrankRadioFree-v1.1.20-vc22.apk",
+  "sha256": "961961f3674800a75d8d58346015b9320277df05ad9d152b7639aa6f7de89edb",
+  "sizeBytes": 5166098,
+  "minSupportedVersionCode": 0,
+  "mandatory": false,
+  "publishedAt": "2026-12-24",
+  "downloaderCode": "",
+  "whatsNew": [
+    "Twice-monthly commercial-free station update sync with review queue and local overlay catalog",
+    "Automatic verified app updater using GitHub Releases with SHA-256 and signer verification"
+  ]
+}
