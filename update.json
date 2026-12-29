@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "versionName": "1.1.21",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/fmaresca/frankradiofree-releases/releases/download/v1.1.21-vc23/FrankRadioFree-v1.1.21-vc23.apk",
-  "sha256": "fac204b91e3f01c7e08d9d2a0c43a8f13023eaee4e38d688996a27ec50a6026a",
-  "sizeBytes": 5182922,
+  "versionName": "1.1.22",
+  "versionCode": 24,
+  "apkUrl": "https://github.com/fmaresca/frankradiofree-releases/releases/download/v1.1.22-vc24/FrankRadioFree-v1.1.22-vc24.apk",
+  "sha256": "8deaa2c0f8b2b47668902fdced79c835f0b5cbb328bd82717c98acb74d5cc06b",
+  "sizeBytes": 5166542,
   "minSupportedVersionCode": 0,
   "mandatory": false,
-  "publishedAt": "2026-12-28",
+  "publishedAt": "2026-12-29",
   "downloaderCode": "",
   "whatsNew": [
-    "Hardened Android Auto recognition: faster cold-start media path and offloaded startup disk I/O",
-    "Removed R8-broken getSessionCompat reflection from RadioPlaybackService",
-    "Broadened host allowlist with official Google automotive host entries and added bounded 20-event diagnostics log",
-    "Added Android Auto Readiness screen in Settings with zero new permissions",
-    "Fixed exact-alarm fallback notification dedupe timing and stripped Log.i in release builds",
-    "Station sync: auto-apply proven additions & modifications stays OFF by default; represented & dead streams always require approval"
+    "Host validator always unions hosts_allowlist_production with built-in fallback hosts (5 verified Google entries)",
+    "Fixed false-positive Last Car Session logging: allowlist load logs once per process and never stamps session timestamp",
+    "Offloaded remaining startup SharedPreferences and helper initializations onto Dispatchers.IO",
+    "Short-circuited LogUtils.i/d before redaction in release builds and precompiled Regex patterns",
+    "Clarified auto-apply toggle copy: proven additions (with genre) and modifications auto-apply only when toggled ON; dead streams and represented candidates always require manual approval",
+    "Added optional enableCarAppService=true manifest placeholder (default true, zero behavior change); Made For You cleanly deferred to next build"
   ]
 }
