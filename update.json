@@ -1,16 +1,20 @@
 {
   "schema": 1,
-  "versionName": "1.1.20",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/fmaresca/frankradiofree-releases/releases/download/v1.1.20-vc22/FrankRadioFree-v1.1.20-vc22.apk",
-  "sha256": "961961f3674800a75d8d58346015b9320277df05ad9d152b7639aa6f7de89edb",
-  "sizeBytes": 5166098,
+  "versionName": "1.1.21",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/fmaresca/frankradiofree-releases/releases/download/v1.1.21-vc23/FrankRadioFree-v1.1.21-vc23.apk",
+  "sha256": "fac204b91e3f01c7e08d9d2a0c43a8f13023eaee4e38d688996a27ec50a6026a",
+  "sizeBytes": 5182922,
   "minSupportedVersionCode": 0,
   "mandatory": false,
-  "publishedAt": "2026-12-24",
+  "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Twice-monthly commercial-free station update sync with review queue and local overlay catalog",
-    "Automatic verified app updater using GitHub Releases with SHA-256 and signer verification"
+    "Hardened Android Auto recognition: faster cold-start media path and offloaded startup disk I/O",
+    "Removed R8-broken getSessionCompat reflection from RadioPlaybackService",
+    "Broadened host allowlist with official Google automotive host entries and added bounded 20-event diagnostics log",
+    "Added Android Auto Readiness screen in Settings with zero new permissions",
+    "Fixed exact-alarm fallback notification dedupe timing and stripped Log.i in release builds",
+    "Station sync: auto-apply proven additions & modifications stays OFF by default; represented & dead streams always require approval"
   ]
 }
