@@ -1,9 +1,14 @@
 {
   "schema": 1,
   "enabled": true,
-  "generatedAt": "2026-12-24T00:00:00Z",
-  "sweepId": "2026-12-24-initial",
+  "generatedAt": "2027-01-01T14:48:56Z",
+  "sweepId": "2027-01-01",
   "candidates": [],
-  "modifications": [],
+  "modifications": [
+    {
+      "stationId": 10050,
+      "newName": "iHeart Christmas Pop"
+    }
+  ],
   "deadStreams": []
 }
